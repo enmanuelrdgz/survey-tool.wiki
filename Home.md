@@ -3,6 +3,6 @@ Este repositorio contiene el codigo de una API REST construida con Spring Boot. 
 Estoy teniendo problemas para configurar correctamente el servidor, problemas relacionados con la red
 
 En la carpeta controller se encuentran los controladores de la API. He definido 3 controladores:
-* AuthController
+* AuthController: este controlador se encarga de proporcionar dos endpoints: el de login y el de registro. Para eso se importa el authService, el cual se encarga de hacer el login. El controlador solamente 
 * PollController
 * 
