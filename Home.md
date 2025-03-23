@@ -2,7 +2,7 @@ Este repositorio contiene el codigo de una API REST construida con Spring Boot. 
 
 Estoy teniendo problemas para configurar correctamente el servidor, problemas relacionados con la red
 
-Los endpoints de la api son los siguientes:
-
-POST auth/signin
-Este endpoint recibe las credenciales del usuario (nickname y password), y luego verifica que efectivamente la contrasena es correcta y genera un JWT que se envia al cliente
+En la carpeta controller se encuentran los controladores de la API. He definido 3 controladores:
+* AuthController
+* PollController
+* 
