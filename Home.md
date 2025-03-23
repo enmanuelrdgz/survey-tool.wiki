@@ -1,1 +1,1 @@
-Es repositorio contiene el codigo de una API REST construida con Spring Boot. Esta API esta desplegada en un 
+Este repositorio contiene el codigo de una API REST construida con Spring Boot. Esta API esta desplegada en una instancia EC2 
