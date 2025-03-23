@@ -1,1 +1,1 @@
-llalalalalala
+Este servicio se encarga de proporcionar la logica de login y registro. Ambas logicas son muy primitivas, simplemente comparan que la password pasada por el cliente es igual a la que se encuentra en la base de datos.
